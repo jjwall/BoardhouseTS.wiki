@@ -1,1 +1,1 @@
-Welcome to the BoardhouseTS wiki!
+Visit https://jjwall.github.io/BoardhouseTS/ to view the wiki.
